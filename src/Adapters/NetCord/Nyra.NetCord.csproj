@@ -14,6 +14,6 @@
     <PackageReference Include="StyleCop.Analyzers" Version="1.4.47-beta" PrivateAssets="all" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="NetCord" Version="1.0.0-beta.31" />
+    <PackageReference Include="NetCord" Version="1.0.0-beta.32" />
   </ItemGroup>
 </Project>
