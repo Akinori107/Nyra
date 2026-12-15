@@ -10,6 +10,7 @@ Nyra is a .NET 10 and .NET 11 client for [Lavalink v4.2+](https://github.com/lav
 |:--------:|:-------:|:------------:|
 | Lavalink |  4.2.0  |    4.2.2     |
 | NodeLink | 3.10.0  |    3.10.0    |
+| Auxline  |  1.0.0  |    1.0.0     |
 
 You don't need any config, Nyra figures out which server it's talking to. More on [Runtime detection](#runtime-detection).
 

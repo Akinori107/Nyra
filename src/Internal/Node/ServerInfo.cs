@@ -5,7 +5,8 @@ internal sealed record ServerInfo(
     string RawVersion,
     NodeVersion? Version,
     IReadOnlySet<string> Plugins,
-    IReadOnlySet<string>? EnabledFilters = null
+    IReadOnlySet<string>? EnabledFilters = null,
+    bool IsAuxline = false
 )
 {
     internal bool HasPlugin(string name) => Plugins.Contains(name);

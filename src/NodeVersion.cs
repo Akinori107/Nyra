@@ -13,6 +13,9 @@ public readonly struct NodeVersion(int major, int minor, int patch)
     /// <summary>Oldest NodeLink version supported.</summary>
     public static NodeVersion MinimumNodeLink { get; } = new(3, 10, 0);
 
+    /// <summary>Oldest Auxline version supported.</summary>
+    public static NodeVersion MinimumAuxline { get; } = new(1, 0, 0);
+
     /// <summary>Oldest Lavalink version supported.</summary>
     public static NodeVersion MinimumLavalink { get; } = new(4, 2, 0);
 

@@ -76,12 +76,18 @@ internal sealed class NodeServerInfo
                 $"The server at {_node.Endpoint} did not report a version."
             );
 
-        var minimum = info.IsNodeLink ? NodeVersion.MinimumNodeLink : NodeVersion.MinimumLavalink;
+        var minimum =
+            info.IsNodeLink ? NodeVersion.MinimumNodeLink
+            : info.IsAuxline ? NodeVersion.MinimumAuxline
+            : NodeVersion.MinimumLavalink;
         if (info.Version is { } version)
         {
             if (version < minimum)
             {
-                var software = info.IsNodeLink ? "NodeLink" : "Lavalink";
+                var software =
+                    info.IsNodeLink ? "NodeLink"
+                    : info.IsAuxline ? "Auxline"
+                    : "Lavalink";
                 throw new IncompatibleServerException(
                     $"{software} {version} at {_node.Endpoint} is too old, {software} {minimum} or newer is required."
                 );

@@ -37,6 +37,7 @@ internal sealed class InfoRest
         {
             var reader = new Utf8JsonReader(json);
             var isNodeLink = false;
+            var isAuxline = false;
             string? semver = null;
             var plugins = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             var filters = new HashSet<string>(StringComparer.Ordinal);
@@ -53,6 +54,11 @@ internal sealed class InfoRest
                         isNodeLink = reader.TokenType is JsonTokenType.True;
                     else
                         reader.Skip();
+                }
+                else if (member.ValueTextEquals("auxline"u8))
+                {
+                    isAuxline = reader.TokenType == JsonTokenType.StartObject;
+                    reader.Skip();
                 }
                 else if (member.ValueTextEquals("version"u8))
                 {
@@ -132,7 +138,8 @@ internal sealed class InfoRest
                 semver ?? string.Empty,
                 version,
                 plugins,
-                enabledFilters
+                enabledFilters,
+                isAuxline
             );
         }
         catch (JsonException exception)
