@@ -15,7 +15,7 @@ if (node.Version is not { } version || version >= new NodeVersion(3, 10, 0))
 }
 ```
 
-Nyra needs Lavalink 4.2.0 or newer and NodeLink 3.9.0 or newer. Calls on an older server throw `IncompatibleServerException`. More info: [Node](../api/Nyra.Node.yml) and [NodeVersion](../api/Nyra.NodeVersion.yml).
+Nyra needs Lavalink 4.2.0+, NodeLink 3.10.0+ or Auxline 1.0.0+. Calls on an older server throw `IncompatibleServerException`. More info: [Node](../api/Nyra.Node.yml) and [NodeVersion](../api/Nyra.NodeVersion.yml).
 
 ## What only one server can do
 
