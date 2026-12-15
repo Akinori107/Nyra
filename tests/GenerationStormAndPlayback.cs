@@ -63,7 +63,7 @@ public sealed class GenerationStormAndPlayback
         var server = new FakeNodeServer
         {
             IsNodeLink = !lavalink,
-            Semver = lavalink ? "4.2.0" : "3.9.1",
+            Semver = lavalink ? "4.2.0" : "3.10.0",
         };
         var holder = new List<string> { PlayerJson(null) };
         var gate = new List<TaskCompletionSource?> { null };

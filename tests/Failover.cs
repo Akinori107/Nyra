@@ -46,7 +46,7 @@ public sealed class Failover
             servers[i] = new FakeNodeServer
             {
                 IsNodeLink = nodeLink[i],
-                Semver = nodeLink[i] ? "3.9.1" : "4.2.0",
+                Semver = nodeLink[i] ? "3.10.0" : "4.2.0",
                 ResumeOnReconnect = resume,
                 Down = i == startDown,
             };

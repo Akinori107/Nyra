@@ -24,7 +24,7 @@ public sealed class JsonEdge
     private static string PaddedInfo(int length)
     {
         const string head =
-            """{"version":{"semver":"3.9.1"},"isNodelink":true,"plugins":[],"pad":" """;
+            """{"version":{"semver":"3.10.0"},"isNodelink":true,"plugins":[],"pad":" """;
         const string tail = "\"}";
         return head.TrimEnd()
             + new string('x', length - head.TrimEnd().Length - tail.Length)

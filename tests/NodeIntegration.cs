@@ -99,7 +99,7 @@ public sealed class NodeIntegration
                 .That(
                     (await node.GetVersionAsync().ConfigureAwait(false))
                         ?.ToString()
-                        .StartsWith("3.9", StringComparison.Ordinal)
+                        .StartsWith("3.10", StringComparison.Ordinal)
                 )
                 .IsTrue();
 

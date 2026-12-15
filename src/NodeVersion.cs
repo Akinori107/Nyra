@@ -11,7 +11,7 @@ public readonly struct NodeVersion(int major, int minor, int patch)
         IComparable<NodeVersion>
 {
     /// <summary>Oldest NodeLink version supported.</summary>
-    public static NodeVersion MinimumNodeLink { get; } = new(3, 9, 0);
+    public static NodeVersion MinimumNodeLink { get; } = new(3, 10, 0);
 
     /// <summary>Oldest Lavalink version supported.</summary>
     public static NodeVersion MinimumLavalink { get; } = new(4, 2, 0);

@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <PackageId>Nyra.DiscordNet</PackageId>
-    <Description>Discord.Net adapter for Nyra, a Lavalink v4.2+ and NodeLink v3.9+ client.</Description>
+    <Description>Discord.Net adapter for Nyra, a Lavalink v4.2+ and NodeLink v3.10+ client.</Description>
     <PackageTags>discord;lavalink;nodelink;audio;music;discordnet</PackageTags>
   </PropertyGroup>
 

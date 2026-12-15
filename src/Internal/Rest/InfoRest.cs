@@ -138,7 +138,7 @@ internal sealed class InfoRest
         catch (JsonException exception)
         {
             throw new IncompatibleServerException(
-                $"The {Routes.Info} response of the server is not valid JSON, only Lavalink v4.2+ and NodeLink v3.9+ are supported.",
+                $"The {Routes.Info} response of the server is not valid JSON, only Lavalink v4.2+ and NodeLink v3.10+ are supported.",
                 exception
             );
         }

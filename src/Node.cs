@@ -9,7 +9,7 @@ using Nyra.Internal;
 namespace Nyra;
 
 /// <summary>
-/// A connection to a Lavalink v4.2+ or NodeLink v3.9+ server, which one is detected at connect. An older
+/// A connection to a Lavalink v4.2+ or NodeLink v3.10+ server, which one is detected at connect. An older
 /// server makes the queries throw <see cref="IncompatibleServerException"/>.
 /// </summary>
 public sealed class Node : IAsyncDisposable, IDisposable
@@ -160,7 +160,7 @@ public sealed class Node : IAsyncDisposable, IDisposable
     /// </summary>
     public bool IsNodeLink => ServerInfo?.IsNodeLink ?? false;
 
-    /// <summary>Server-reported version, like <c>3.9.0</c>.</summary>
+    /// <summary>Server-reported version, like <c>3.10.0</c>.</summary>
     /// <remarks>
     /// Null before the first connect, after a disconnect until the next query, and on Lavalink dev builds. A
     /// NodeLink dev build reads as its base version.

@@ -14,7 +14,6 @@ public enum LoadStreamFormat
     /// </summary>
     /// <remarks>
     /// The header of an unknown-length stream carries a placeholder size, players show a wrong duration on it.
-    /// NodeLink 3.10.0 and newer.
     /// </remarks>
     Wav = 1,
 }

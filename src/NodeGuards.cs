@@ -8,24 +8,14 @@ internal static class NodeGuards
 
     internal const string LavaSrcPlugin = "lavasrc-plugin";
 
-    internal static void RequireNodeLink(Node node, string feature, NodeVersion? minimum = null) =>
-        RequireNodeLink(node.ServerInfo, node, feature, minimum);
+    internal static void RequireNodeLink(Node node, string feature) =>
+        RequireNodeLink(node.ServerInfo, node, feature);
 
-    internal static void RequireNodeLink(
-        ServerInfo? info,
-        Node node,
-        string feature,
-        NodeVersion? minimum = null
-    )
+    internal static void RequireNodeLink(ServerInfo? info, Node node, string feature)
     {
         if (info is { IsNodeLink: false })
             throw new NotSupportedException(
                 $"{feature} requires NodeLink, the node '{node.Name}' is Lavalink."
-            );
-
-        if (info is { Version: { } version } held && minimum is { } required && version < required)
-            throw new NotSupportedException(
-                $"{feature} requires NodeLink {required} or newer, the node '{node.Name}' runs {held.RawVersion}."
             );
     }
 

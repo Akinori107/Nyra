@@ -2,7 +2,7 @@
   <PropertyGroup>
     <NoWarn>$(NoWarn);NU5104</NoWarn>
     <PackageId>Nyra.DSharpPlus.Nightly</PackageId>
-    <Description>DSharpPlus Nightly adapter for Nyra, a Lavalink v4.2+ and NodeLink v3.9+ client.</Description>
+    <Description>DSharpPlus Nightly adapter for Nyra, a Lavalink v4.2+ and NodeLink v3.10+ client.</Description>
     <PackageTags>discord;lavalink;nodelink;audio;music;dsharpplus</PackageTags>
   </PropertyGroup>
 

@@ -208,7 +208,7 @@ internal sealed class FakeNodeServer : IDisposable
 
     public bool IsNodeLink { get; init; } = true;
 
-    public string Semver { get; init; } = "3.9.1";
+    public string Semver { get; init; } = "3.10.0";
 
     public string SessionId { get; set; } = "fake-session";
 

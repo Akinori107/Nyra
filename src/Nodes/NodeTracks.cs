@@ -246,12 +246,6 @@ public sealed class NodeTracks
         await _node
             .RequireNodeLinkAsync("the load stream route", cancellationToken)
             .ConfigureAwait(false);
-        if (format is LoadStreamFormat.Wav)
-            NodeGuards.RequireNodeLink(
-                _node,
-                "the wav format of the load stream",
-                new NodeVersion(3, 10, 0)
-            );
         if (filters is { } streamFilters)
         {
             FilterValidation.ValidateFilterBounds(streamFilters, nodeLink: true);
